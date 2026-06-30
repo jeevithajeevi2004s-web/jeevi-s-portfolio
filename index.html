@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional Portfolio of Jeevitha S - B.Tech student in Artificial Intelligence and Data Science. Experience in Python, SQL, machine learning, and data analytics.">
+  <meta name="keywords" content="Jeevitha S, Portfolio, Artificial Intelligence, Data Science, Machine Learning, Python Developer, SQL Database, Web Developer">
+  <meta name="author" content="Jeevitha S">
+  <title>Jeevitha S | AI & Data Science Portfolio</title>
+  
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header id="header">
+    <div class="container nav-wrapper">
+      <a href="#" class="logo" id="logo-link">
+        JEEVITHA<span class="logo-dot"></span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#timeline">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#github">GitHub</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-controls">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle light/dark theme">
+          <!-- Sun Icon -->
+          <svg class="sun" viewBox="0 0 24 24">
+            <path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.01c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/>
+          </svg>
+          <!-- Moon Icon -->
+          <svg class="moon" viewBox="0 0 24 24">
+            <path d="M12.3 22h-.1c-5.5 0-10-4.5-10-10 0-4.8 3.5-8.9 8.2-9.8.6-.1 1.2.3 1.3.9.1.6-.2 1.2-.8 1.4-3.6 1.2-6 4.7-6 8.5 0 4.4 3.6 8 8 8 3.8 0 7.3-2.4 8.5-6 .2-.6.8-.9 1.4-.8.6.1 1 .7.9 1.3C21.2 18.5 17.1 22 12.3 22z"/>
+          </svg>
+        </button>
+        
+        <!-- Burger menu trigger -->
+        <button class="burger" id="burger-menu" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="hero-badge">Artificial Intelligence & Data Science</span>
+        <h1 class="hero-title">Jeevitha S</h1>
+        <h2 class="hero-subtitle">Aspiring <span class="gradient-text" id="typewriter-text">AI Developer</span><span class="cursor">|</span></h2>
+        <p class="hero-desc">B.Tech student specializing in Artificial Intelligence and Data Science at CMS College of Engineering. Focused on translating machine learning, data engineering, and web development principles into real-world software solutions.</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">
+            Explore Work
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 13l-7 7-7-7m14-6l-7 7-7-7"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+      
+      <div class="hero-image-container reveal">
+        <div class="hero-image-wrapper">
+          <img src="assets/profile.jpg?v=2" alt="Jeevitha S Profile" class="hero-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Statistics Bar -->
+  <div class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <span class="stat-num" data-val="81">0</span>
+        <span class="stat-label">B.Tech Academics (%)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-val="98">0</span>
+        <span class="stat-label">Secondary SSLC (%)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-val="3">0</span>
+        <span class="stat-label">Tech Workshops Attended</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-val="2">0</span>
+        <span class="stat-label">Key Core Projects Built</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <p class="section-subtitle reveal">A developer's mindset: continuous learning and engineering code that impacts lives.</p>
+      
+      <div class="about-grid">
+        <div class="about-info reveal">
+          <h3 class="gradient-text">Who I Am</h3>
+          <p>I am a disciplined and goal-oriented engineering undergraduate with a deep fascination for data structures, machine learning patterns, and database management. My academic journey is built on problem solving and a drive to convert conceptual theory into modular, performant applications.</p>
+          <p>Whether analyzing complex healthcare reports to classify clinical risk, or designing relational schemas for event management platforms, I aim to keep my codebase transparent, scalable, and responsive to user needs.</p>
+          <p>Fluent in Tamil and English, I bring a collaborative spirit, quick adaptability, and a structured perspective to cross-functional engineering teams.</p>
+        </div>
+        
+        <div class="about-features reveal">
+          <!-- Strengths -->
+          <div class="about-feature-card">
+            <div class="about-feature-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <h4>Quick Learner</h4>
+            <p>Rapidly acquiring skills in Python libraries, modern frameworks, and analytical tools to stay ahead of technical demands.</p>
+          </div>
+          
+          <div class="about-feature-card">
+            <div class="about-feature-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+              </svg>
+            </div>
+            <h4>Problem Solving</h4>
+            <p>Analyzing algorithms, optimizing complex database queries, and designing logical models for application backends.</p>
+          </div>
+          
+          <div class="about-feature-card">
+            <div class="about-feature-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+              </svg>
+            </div>
+            <h4>Team Player</h4>
+            <p>Collaborating effectively with project partners, communicating clearly, and aligning individual tasks with overall goals.</p>
+          </div>
+          
+          <div class="about-feature-card">
+            <div class="about-feature-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.343 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+              </svg>
+            </div>
+            <h4>Adaptable Mindset</h4>
+            <p>Comfortable switching environments between Linux and Windows, utilizing new developer CLI commands and toolchains.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills & Stack -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Technical Stack</h2>
+      <p class="section-subtitle reveal">The technologies and tools I utilize to compile logic, manage schemas, and deploy products.</p>
+      
+      <div class="skills-grid">
+        <!-- Programming & Databases -->
+        <div class="skills-category reveal">
+          <h3>
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+            </svg>
+            Languages & Database
+          </h3>
+          <div class="skills-list">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">DBMS</span>
+          </div>
+        </div>
+
+        <!-- Frontend Web Technologies -->
+        <div class="skills-category reveal">
+          <h3>
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+            </svg>
+            Frontend Layout
+          </h3>
+          <div class="skills-list">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">Responsive Design</span>
+            <span class="skill-tag">UI/UX Layout</span>
+          </div>
+        </div>
+
+        <!-- Core Concepts & OS -->
+        <div class="skills-category reveal">
+          <h3>
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+            </svg>
+            Core & OS
+          </h3>
+          <div class="skills-list">
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">Object Oriented Principles</span>
+            <span class="skill-tag">Linux Operating System</span>
+            <span class="skill-tag">Windows Environment</span>
+          </div>
+        </div>
+
+        <!-- Developer Toolchains -->
+        <div class="skills-category reveal">
+          <h3>
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+            </svg>
+            Tooling & Workflows
+          </h3>
+          <div class="skills-list">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Command Line Interface</span>
+            <span class="skill-tag">MS Office</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Combined Education & Journey Timeline -->
+  <section id="timeline">
+    <div class="container">
+      <h2 class="section-title reveal">Educational Journey & Certifications</h2>
+      <p class="section-subtitle reveal">A chronological view of my academic records, hands-on workshops, and specialized training.</p>
+      
+      <div class="experience-timeline">
+        
+        <!-- B.Tech Degree -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-title">
+                <h3>B.Tech - Artificial Intelligence & Data Science</h3>
+                <div class="timeline-institution">CMS College of Engineering</div>
+              </div>
+              <span class="timeline-date">2023 - 2027</span>
+            </div>
+            <div class="timeline-body">
+              <p>Undergraduate coursework focusing on core statistical algorithms, relational databases, neural concepts, data structuring, and modern web application development.</p>
+              <span class="timeline-badge">Scored 81% Aggregated</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Computer Vision Certification -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-title">
+                <h3>Computer Vision Practical Workshop</h3>
+                <div class="timeline-institution">IIT Research Park</div>
+              </div>
+              <span class="timeline-date">Certification</span>
+            </div>
+            <div class="timeline-body">
+              <p>Hands-on training session covering pixel-level analytics, edge detection, facial feature classification, and convolutional pattern extraction in Python environments.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Robotics Workshop -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-title">
+                <h3>Robotics Engineering Workshop</h3>
+                <div class="timeline-institution">IIT Research Park</div>
+              </div>
+              <span class="timeline-date">Certification</span>
+            </div>
+            <div class="timeline-body">
+              <p>Studied micro-controller coding, sensor integration (ultrasonic, IR), motor configuration, and compiled real-time logic loops to automate physical bots.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Power BI Workshop -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-title">
+                <h3>Power BI Data Visualization & Dashboarding</h3>
+                <div class="timeline-institution">Kongu Nadu College of Engineering & Technology</div>
+              </div>
+              <span class="timeline-date">Training</span>
+            </div>
+            <div class="timeline-body">
+              <p>Explored data model loading, data cleaning/transformations using Power Query, DAX functions, and built interactive enterprise-grade dashboards to extract insights.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Higher Secondary (HSC) -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-title">
+                <h3>Higher Secondary Certificate (HSC)</h3>
+                <div class="timeline-institution">Vidhya Vikas Matric Higher Secondary School</div>
+              </div>
+              <span class="timeline-date">2021 - 2022</span>
+            </div>
+            <div class="timeline-body">
+              <p>Specialization in Mathematics, Physics, Chemistry, and Computer Science. Built a strong analytical foundation for engineering studies.</p>
+              <span class="timeline-badge">Scored 78%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SSLC Schooling -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-title">
+                <h3>Secondary School Leaving Certificate (SSLC)</h3>
+                <div class="timeline-institution">Christ Matriculation School</div>
+              </div>
+              <span class="timeline-date">2019 - 2020</span>
+            </div>
+            <div class="timeline-body">
+              <p>Completed general education syllabus with an exceptional record in Science and Mathematics.</p>
+              <span class="timeline-badge">Scored 98%</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase Section -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Featured Projects</h2>
+      <p class="section-subtitle reveal">A deep dive into the applications I have engineered, detailing design choices, challenges, and results.</p>
+      
+      <div class="projects-grid">
+        
+        <!-- Project 1: Medical Report Analyzer -->
+        <div class="project-card reveal">
+          <div class="project-image-box">
+            <!-- Heart Rate / Analytics SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75M9 5l.75.75L12 8.25m-6 7.5L5.25 15 3 12.75M17 19l-.75-.75L14 15.75M21 9l-2.25 2.25L17 13.5" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span>AI Classifier</span>
+              <span>Python</span>
+              <span>Healthcare ML</span>
+            </div>
+            <h3 class="project-title">AI Medical Report Analyzer</h3>
+            <p class="project-desc">A diagnostic support tool designed to analyze medical health parameters and classify patient records into distinct risk levels (Low, Medium, High) for clinical triage support.</p>
+            <div class="project-links">
+              <button class="project-btn project-btn-details" onclick="openProjectModal('medical')">Read Case Study</button>
+              <a href="https://github.com/jeevithajeevi2004s-web" target="_blank" class="project-btn project-btn-github" rel="noopener">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Alumni Management Platform -->
+        <div class="project-card reveal">
+          <div class="project-image-box">
+            <!-- Networking Node SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span>Web Platform</span>
+              <span>MySQL</span>
+              <span>Communication</span>
+            </div>
+            <h3 class="project-title">Alumni Management Platform</h3>
+            <p class="project-desc">A portal designed to connect collegiate alumni networks. Features automatic event invitations, dynamic participant tracking, and multi-channel notification systems.</p>
+            <div class="project-links">
+              <button class="project-btn project-btn-details" onclick="openProjectModal('alumni')">Read Case Study</button>
+              <a href="https://github.com/jeevithajeevi2004s-web" target="_blank" class="project-btn project-btn-github" rel="noopener">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub Showcase Section -->
+  <section id="github" class="github-showcase">
+    <div class="container">
+      <h2 class="section-title reveal">GitHub Showcase</h2>
+      <p class="section-subtitle reveal">Summarizing repository status, core coding activities, and collaborative software footprints.</p>
+      
+      <div class="github-box reveal">
+        <div class="github-header">
+          <div class="github-profile-info">
+            <img src="assets/profile.jpg?v=2" alt="Jeevitha S GitHub Profile" class="github-avatar">
+            <div class="github-meta">
+              <h3>jeevithajeevi2004s-web</h3>
+              <p>GitHub Developer Member since 2023</p>
+            </div>
+          </div>
+          <a href="https://github.com/jeevithajeevi2004s-web" target="_blank" class="btn btn-secondary" rel="noopener">Visit Profile</a>
+        </div>
+        
+        <div class="github-stats-container">
+          <div class="github-stat">
+            <div class="github-stat-num">10+</div>
+            <div class="github-stat-label">Repositories</div>
+          </div>
+          <div class="github-stat">
+            <div class="github-stat-num">240+</div>
+            <div class="github-stat-label">Commits This Year</div>
+          </div>
+          <div class="github-stat">
+            <div class="github-stat-num">99.8%</div>
+            <div class="github-stat-label">Python / SQL Codebases</div>
+          </div>
+        </div>
+        
+        <div>
+          <h4 style="margin-bottom:1rem; font-weight:600;">Active Repository</h4>
+          <div class="github-repo-card">
+            <div class="github-repo-header">
+              <a href="https://github.com/jeevithajeevi2004s-web" target="_blank" class="github-repo-name" rel="noopener">ai-medical-analyzer</a>
+              <span style="font-size:0.75rem; background:rgba(0,242,254,0.1); color:var(--accent-primary); padding:0.15rem 0.5rem; border-radius:4px; font-weight:600;">Public</span>
+            </div>
+            <p class="github-repo-desc">Diagnostic health parameters classification tool leveraging machine learning algorithms to perform immediate patient risk tier assignments (Python & DBMS logic).</p>
+            <div class="github-repo-footer">
+              <span>
+                <span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#3572A5; margin-right:2px;"></span>
+                Python
+              </span>
+              <span>
+                <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .25a.75.75 0 0 1 .673.418l3.058 6.197 6.839.994a.75.75 0 0 1 .415 1.279l-4.948 4.823 1.168 6.811a.75.75 0 0 1-1.088.791L12 18.347l-6.117 3.216a.75.75 0 0 1-1.088-.79l1.168-6.811-4.948-4.823a.75.75 0 0 1 .416-1.279l6.839-.994L11.327.668A.75.75 0 0 1 12 .25z"/></svg>
+                12 Stars
+              </span>
+              <span>Updated 3 days ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Connection Section -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Connect With Me</h2>
+      <p class="section-subtitle reveal">Feel free to reach out for project collaboration, recruitment inquiries, or technology discussions.</p>
+      
+      <div class="contact-grid">
+        <div class="contact-info-column reveal">
+          <div class="contact-card">
+            <!-- Contact Card details -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <a href="mailto:jeevithajeevi2004s@gmail.com">jeevithajeevi2004s@gmail.com</a>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 00.996.86h1.11a1 1 0 00.996-.86l.548-2.2a1 1 0 01.94-.725H21a2 2 0 012 2v1.5a10.5 10.5 0 01-10.5 10.5H11.5c-3.1 0-6-1.5-7.9-4-1.9-2.5-2.6-5.7-1.9-8.7V5z"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Phone</h4>
+                <p>+91 63814 45827</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Location</h4>
+                <p>Krishnagiri, Tamil Nadu, India</p>
+              </div>
+            </div>
+            
+            <div>
+              <h4 style="margin-bottom:0.75rem; font-size:0.85rem; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.05em;">Social Links</h4>
+              <div class="social-links">
+                <a href="https://linkedin.com/in/jeevitha-s-4338973a3" target="_blank" class="social-btn" aria-label="LinkedIn Profile" rel="noopener">
+                  <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <a href="https://github.com/jeevithajeevi2004s-web" target="_blank" class="social-btn" aria-label="GitHub Profile" rel="noopener">
+                  <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Resume Download Action -->
+            <div style="margin-top:1.5rem; border-top:1px solid var(--border-color); padding-top:1.5rem;">
+              <a href="assets/resume.jpg" download="Jeevitha_S_Resume.jpg" class="btn btn-primary" style="width:100%;">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                </svg>
+                Download Resume
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-column reveal">
+          <form id="contact-form" onsubmit="handleContactSubmit(event)">
+            <h3 style="margin-bottom:1.5rem;" class="gradient-text">Send Message</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <input type="text" id="form-name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Your Email</label>
+                <input type="email" id="form-email" placeholder="john@example.com" required>
+              </div>
+              <div class="form-group form-group-full">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" placeholder="Project Collaboration Invitation" required>
+              </div>
+              <div class="form-group form-group-full">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" rows="5" placeholder="Let's build something amazing together..." required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              Send Message
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-wrapper">
+      <a href="#" class="footer-logo">JEEVITHA</a>
+      <p class="footer-copyright">&copy; 2026 Jeevitha S. All rights reserved. Designed with precision.</p>
+    </div>
+  </footer>
+
+  <!-- Dynamic Case Study Modal Overlay -->
+  <div class="modal-overlay" id="project-modal" onclick="closeProjectModal(event)">
+    <div class="modal-container" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" onclick="hideProjectModal()" aria-label="Close modal">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      
+      <div class="modal-body" id="modal-content">
+        <!-- Content will be injected dynamically via Javascript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Message -->
+  <div class="toast-msg" id="toast-message">
+    Success! Message sent successfully.
+  </div>
+
+  <!-- JS Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
